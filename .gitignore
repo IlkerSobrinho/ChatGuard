@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pkl
+*.sha256
+.env
+.env.*
+!.env.example
+*.pem
+*.key
